@@ -11,12 +11,14 @@
             "id": "e636bbf584c65807",
             "type": "leaf",
             "state": {
-              "type": "image",
+              "type": "markdown",
               "state": {
-                "file": "media/Pasted image 20260801083317.png"
+                "file": "General Playing.md",
+                "mode": "source",
+                "source": false
               },
-              "icon": "lucide-image",
-              "title": "Pasted image 20260801083317"
+              "icon": "lucide-file",
+              "title": "General Playing"
             }
           }
         ]
@@ -92,7 +94,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "media/Pasted image 20260801083317.png",
+                "file": "General Playing.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -102,7 +104,7 @@
                 "unlinkedCollapsed": true
               },
               "icon": "links-coming-in",
-              "title": "Backlinks for Pasted image 20260801083317"
+              "title": "Backlinks for General Playing"
             }
           },
           {
@@ -111,12 +113,12 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "media/Pasted image 20260801083317.png",
+                "file": "General Playing.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
               "icon": "links-going-out",
-              "title": "Outgoing links from Pasted image 20260801083317"
+              "title": "Outgoing links from General Playing"
             }
           },
           {
@@ -154,13 +156,13 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "media/Pasted image 20260801083317.png",
+                "file": "General Playing.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
               },
               "icon": "lucide-list",
-              "title": "Outline of Pasted image 20260801083317"
+              "title": "Outline of General Playing"
             }
           }
         ]
@@ -183,8 +185,11 @@
   },
   "active": "e636bbf584c65807",
   "lastOpenFiles": [
-    "media/Pasted image 20260801083447.png",
+    "media/Pasted image 20260801084550.png",
+    "media/Pasted image 20260801084547.png",
+    "media/Pasted image 20260801084509.png",
     "media/Pasted image 20260801083317.png",
+    "media/Pasted image 20260801083447.png",
     "General Playing.md",
     "media/Pasted image 20260801083246.png",
     "media/Pasted image 20260801083313.png",
