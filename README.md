@@ -3,5 +3,5 @@ This is Bob's notes of quick info and curiousities he found when reading the DND
 
 # Table of Contents
 
-[General Playing](General%20Playing.md)
+[Playing The Game](Playing%20The%20Game.md)
 [Barbarian](Barbarian.md)
